@@ -1,0 +1,13 @@
+# Binaries
+/cgroupinfo
+/cgroupinfo.exe
+/dist/
+*.test
+*.out
+
+
+# Editors
+.idea/
+.vscode/
+*.swp
+.DS_Store
